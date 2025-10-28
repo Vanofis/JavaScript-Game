@@ -1,0 +1,95 @@
+body
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+body div
+{
+    display: flex;          
+    flex-direction: row;   
+    gap: 10px; 
+}
+
+body div div
+{
+    display: flex;          
+    flex-direction: column;
+    gap: 15px;
+    align-items: center; 
+    justify-content: center;
+}
+
+div
+{
+    border-radius: 20px;
+    text-align: center;
+}
+
+button
+{
+    border-radius: 20px;
+    text-align: center;
+}
+
+.roll
+{
+    background-color: green;
+    width: 200px;
+    height: 50px;
+    font-size: 22pt;
+    font-style: italic;
+    font-weight: bolder;
+    color: white;
+}
+
+.points
+{
+    background-color: cornflowerblue;
+    border-radius: 15px;
+    font-size: 24pt;
+    padding: 5px;
+    width: 150px;
+}
+
+.number
+{
+    outline: 3px;
+    outline-color: black;
+    outline-style: solid;
+    width: 175px;
+    height: 175px;
+    border-radius: 100%;
+    font-size: 28pt;
+    font-weight: bold;
+    background-color: gold;
+}
+
+.name
+{
+    font-size: 24pt;
+    font-weight: bold;
+}
+
+.winText
+{
+    font-size: 24pt;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.nameInput
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    flex-direction: row;
+}
+
+.hidden
+{
+    visibility: hidden;
+}
